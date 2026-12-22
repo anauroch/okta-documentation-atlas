@@ -1,7 +1,8 @@
 import type { Atlas, AtlasLink, AtlasNode, NodeKind, Product } from "./types";
+import { DEV_RELEASES, DEV_SNAPSHOT_DATE } from "./devReleases";
 
 /**
- * Documentation tree for developer.okta.com (snapshot 14 Nov 2026), taken from the site's own
+ * Documentation tree for developer.okta.com (snapshot 14 Nov 2026, plus the guides announced in the release notes since), taken from the site's own
  * sidebar navigation, two to three levels deep. Each row is [depth, label, path, legend group?].
  */
 const DEV = "https://developer.okta.com";
@@ -109,9 +110,13 @@ const GUIDES: Row[] = [
   [2, "Secure Amazon Bedrock Classic AI agents with Okta", "/docs/guides/ai-agent-secure-aws-bedrock/main/"],
   [2, "Secure an Amazon Bedrock AgentCore AI agent", "/docs/guides/ai-agent-secure-amazon-bedrock/main/"],
   [2, "Secure Azure AI Foundry AI agents", "/docs/guides/ai-agent-secure-azure/main/"],
+  [2, "Secure a Databricks Genie AI agent", "/docs/guides/ai-agent-secure-databricks/main/"],
   [2, "Secure a DataRobot AI agent", "/docs/guides/ai-agent-secure-datarobot/main/"],
   [2, "Secure a Google Vertex AI agent", "/docs/guides/ai-agent-secure-google-vertex/main/"],
+  [2, "Secure a Microsoft Copilot Studio AI agent", "/docs/guides/ai-agent-secure-microsoft-copilot-studio/main/"],
   [2, "Secure a Salesforce Agentforce AI agent", "/docs/guides/ai-agent-secure-salesforce-agentforce/main/"],
+  [2, "Secure a ServiceNow AI Agent Studio agent", "/docs/guides/ai-agent-secure-servicenow-ai-agent-studio/main/"],
+  [2, "Secure a Tines AI agent", "/docs/guides/ai-agent-secure-tines/main/"],
   [0, "Okta Open Source MCP Server", "/docs/guides/okta-open-source-mcp-server/main/", "gai"],
   [1, "Install and initialize", "/docs/guides/mcp-server/main/"],
   [1, "Set up Okta app authentication", "/docs/guides/configure-mcp-authentication/main/"],
@@ -461,6 +466,8 @@ section("d-reference", "ref", REFERENCE);
 section("d-sdks", "sdk", SDKS.slice(1)); // the first sidebar row is the SDKs page itself
 section("d-sdks", "sdk", SDK_REPOS);
 section("d-relnotes", "drn", RELNOTES, "rnpage");
+// changelog entries hang off the yearly page they were taken from
+DEV_RELEASES.forEach((r) => { add(r.id, `${r.line} API ${r.ver}`, r.url, r.prod, r.parent, "release").rel = r; });
 
 const kids: Record<string, AtlasNode[]> = {};
 nodes.forEach((n) => { if (n.parent) (kids[n.parent] = kids[n.parent] || []).push(n); });
@@ -472,7 +479,7 @@ function pathOf(n: AtlasNode): string {
 }
 
 export const DEV_ATLAS: Atlas = {
-  id: "dev", name: "Developer docs", host: "developer.okta.com", root: "d-root", snapshot: "2026-11-14",
+  id: "dev", name: "Developer docs", host: "developer.okta.com", root: "d-root", snapshot: DEV_SNAPSHOT_DATE,
   searchHint: "Search pages, e.g. DPoP, SCIM, XAA",
   nodes, links, byId, products: DEV_PRODUCTS,
   legend: Object.keys(DEV_PRODUCTS).filter((k) => k !== "droot"),
