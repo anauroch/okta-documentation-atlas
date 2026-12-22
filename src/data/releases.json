@@ -1,17 +1,436 @@
 {
-  "snapshotDate": "2026-11-17",
+  "snapshotDate": "2026-12-22",
   "releases": [
+    {
+      "id": "r-oie-0106",
+      "prod": "oie",
+      "parent": "rn-oie-prev",
+      "ver": "2026.52.1",
+      "chan": "Preview",
+      "date": "2027-01-06",
+      "upcoming": true,
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/okta-relnotes.htm",
+      "items": [
+        "Scheduled. Dates are subject to change."
+      ]
+    },
+    {
+      "id": "r-oie-0104",
+      "prod": "oie",
+      "parent": "rn-oie-prod",
+      "ver": "2026.51.0",
+      "chan": "Production",
+      "date": "2027-01-04",
+      "upcoming": true,
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/okta-relnotes.htm",
+      "items": [
+        "Scheduled. Dates are subject to change."
+      ]
+    },
+    {
+      "id": "r-oag-1217",
+      "prod": "oag",
+      "parent": "rn-oag",
+      "ver": "2026.51.1",
+      "chan": "GA",
+      "date": "2026-12-17",
+      "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-51-1.htm",
+      "items": [
+        "Security enhancements"
+      ]
+    },
+    {
+      "id": "r-oce-1217",
+      "prod": "oce",
+      "parent": "rn-oce-prev",
+      "ver": "2026.51.0",
+      "chan": "Preview",
+      "date": "2026-12-17",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/preview.htm",
+      "items": [
+        "Rate limit notifications for standard admin roles",
+        "Pre-Start Interval support for rehired employees in SAP SuccessFactors",
+        "EA: System Log events for entitlement safeguard and schema baselines",
+        "6 fixes"
+      ]
+    },
+    {
+      "id": "r-oie-1216",
+      "prod": "oie",
+      "parent": "rn-oie-prev",
+      "ver": "2026.51.0",
+      "chan": "Preview",
+      "date": "2026-12-17",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/preview.htm",
+      "items": [
+        "JWT Bearer grant type in custom authorization server policy rules",
+        "Improved resource server creation experience",
+        "Import AI agents from IBM watsonx Orchestrate",
+        "Attack protection policy",
+        "Device Visibility for macOS and Windows; device assurance OS version update",
+        "Rate limit notifications for standard admin roles",
+        "Pre-Start Interval support for rehired employees in SAP SuccessFactors; improved System Log visibility for Workday import failures",
+        "Prefer phishing-resistant authenticators at sign-in",
+        "On-demand identity verification; Okta API Scopes tab for Client ID Metadata Document apps",
+        "EA: Import AI agents from monday.com",
+        "EA: Block traffic to the Classic Authentication API; Chrome Device Trust on Linux",
+        "EA: System Log events for entitlement safeguard and schema baselines",
+        "13 fixes"
+      ]
+    },
+    {
+      "id": "r-opa-1216",
+      "prod": "oie",
+      "parent": "rn-opa-plat",
+      "ver": "OPA 2026.51.0",
+      "chan": "Production",
+      "date": "2026-12-16",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-51-0.htm",
+      "items": [
+        "Application Administrator role for Okta Privileged Access"
+      ]
+    },
+    {
+      "id": "r-mcp-1215",
+      "prod": "mcp",
+      "parent": "rn-mcp",
+      "ver": "2026.50.1",
+      "chan": "EA",
+      "date": "2026-12-15",
+      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-50-1.htm",
+      "items": [
+        "Support for MCP protocol version 2026-07-28 (alongside 2025-11-25)",
+        "Elicitation: users confirm sensitive actions (needs a client on protocol 2026-07-28)",
+        "Combined tools split into read_* and manage_* tools; read actions on manage_* tools work until 31 Jan 2027"
+      ]
+    },
+    {
+      "id": "r-wf-1215",
+      "prod": "wf",
+      "parent": "rn-wf-prod",
+      "ver": "2026.50.1",
+      "chan": "Production",
+      "date": "2026-12-15",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/production.htm",
+      "items": [
+        "2 fixes"
+      ]
+    },
+    {
+      "id": "r-oce-1215",
+      "prod": "oce",
+      "parent": "rn-oce-prod",
+      "ver": "2026.50.1",
+      "chan": "Production",
+      "date": "2026-12-15",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-50-1.htm",
+      "items": [
+        "Provisioning for RoboForm",
+        "7 fixes"
+      ]
+    },
+    {
+      "id": "r-oie-1214",
+      "prod": "oie",
+      "parent": "rn-oie-prod",
+      "ver": "2026.50.1",
+      "chan": "Production",
+      "date": "2026-12-15",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-50-1.htm",
+      "items": [
+        "Provisioning for RoboForm; import AI agents from N8N",
+        "Stage certification campaigns before launch",
+        "Phishing resistance messaging for authentication policy rules",
+        "Sign-In Widget 7.54.0 and accessibility enhancements",
+        "Integrate Okta with Device Posture Provider",
+        "Cross App Access for Agent Gateway",
+        "EA: Chrome Device Trust on Linux",
+        "EA: Require devices to meet multiple device assurance policies",
+        "20 fixes"
+      ]
+    },
+    {
+      "id": "r-oag-1214",
+      "prod": "oag",
+      "parent": "rn-oag",
+      "ver": "2026.51.0",
+      "chan": "GA",
+      "date": "2026-12-14",
+      "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-51-0.htm",
+      "items": [
+        "Access Gateway temporary offline mode",
+        "RSS feeds for release notes",
+        "7 fixes"
+      ]
+    },
+    {
+      "id": "r-opa-1210",
+      "prod": "oie",
+      "parent": "rn-opa-plat",
+      "ver": "OPA 2026.50.1",
+      "chan": "GA + EA",
+      "date": "2026-12-10",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-50-1.htm",
+      "items": [
+        "Password sync for SaaS app accounts (Preview orgs only)",
+        "Secret search by template field values",
+        "Okta Privileged Access in the App Switcher",
+        "EA: Servers and server accounts in Assignments"
+      ]
+    },
+    {
+      "id": "r-oie-1209",
+      "prod": "oie",
+      "parent": "rn-oie-prev",
+      "ver": "2026.50.1",
+      "chan": "Preview",
+      "date": "2026-12-09",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-50-1.htm",
+      "items": [
+        "Incremental imports for Office 365",
+        "Configuration Designer",
+        "Provisioning for RoboForm; import AI agents from N8N",
+        "Sign-In Widget 7.54.0 and accessibility enhancements",
+        "Phishing resistance messaging for authentication policy rules",
+        "Cross App Access for Agent Gateway; new IP service categories",
+        "EA: Chrome Device Trust on Linux",
+        "EA: Require devices to meet multiple device assurance policies",
+        "21 fixes"
+      ]
+    },
+    {
+      "id": "r-oce-1209",
+      "prod": "oce",
+      "parent": "rn-oce-prev",
+      "ver": "2026.50.1",
+      "chan": "Preview",
+      "date": "2026-12-09",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-50-1.htm",
+      "items": [
+        "Incremental imports for Office 365",
+        "Provisioning for RoboForm",
+        "8 fixes"
+      ]
+    },
+    {
+      "id": "r-iga-1209",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.50.1",
+      "chan": "GA + EA",
+      "date": "2026-12-09",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-50-1.htm",
+      "items": [
+        "Stage certification campaigns before launch",
+        "EA: AI insights for access request approvals",
+        "EA: Submit individual entitlement requests",
+        "4 fixes"
+      ]
+    },
+    {
+      "id": "r-wf-1209",
+      "prod": "wf",
+      "parent": "rn-wf-prev",
+      "ver": "2026.50.1",
+      "chan": "Preview",
+      "date": "2026-12-09",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/preview.htm",
+      "items": [
+        "Additional template categories in Workflows",
+        "New Backupta workflows connector",
+        "5 fixes"
+      ]
+    },
+    {
+      "id": "r-wf-1208",
+      "prod": "wf",
+      "parent": "rn-wf-prod",
+      "ver": "2026.48.0",
+      "chan": "Production",
+      "date": "2026-12-08",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-48-0.htm",
+      "items": [
+        "Governance for Workflows now available in GA",
+        "Markdown Descriptions",
+        "2 fixes"
+      ]
+    },
+    {
+      "id": "r-oce-1207",
+      "prod": "oce",
+      "parent": "rn-oce-prod",
+      "ver": "2026.48.0",
+      "chan": "Production",
+      "date": "2026-12-07",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+      "items": [
+        "On-prem SCIM Connector for SAP NetWeaver ABAP",
+        "More MCP servers in the OIN catalog",
+        "Recently used apps removed after 90 days",
+        "Okta Integration Wizard updates for OIDC SSO and API service integrations",
+        "Custom attributes for the Coupa app",
+        "EA: Governance for Workflows now available in GA",
+        "3 fixes"
+      ]
+    },
+    {
+      "id": "r-oie-1207",
+      "prod": "oie",
+      "parent": "rn-oie-prod",
+      "ver": "2026.48.0",
+      "chan": "Production",
+      "date": "2026-12-07",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+      "items": [
+        "On-prem SCIM Connector for SAP NetWeaver ABAP",
+        "Custom AAGUIDs for Passkey (FIDO2 WebAuthn) authenticator",
+        "Self-service registration policy for ITP",
+        "Enhanced breached credentials protection; block requests from known Indicators of Compromise",
+        "More MCP servers in the OIN catalog; Federation Broker Mode for CIMD apps",
+        "Dedicated AI agent System Log events; new Secure Access Monitor plugin event types",
+        "Sign-In Widget 7.53.0; recently used apps removed after 90 days; Admin Console visual updates",
+        "Okta Integration Wizard updates for OIDC SSO and API service integrations; Coupa custom attributes; updated trusted root CAs for outbound email",
+        "EA: Governance for Workflows now available in GA; Choose which IdP federated users reauthenticate with",
+        "EA: Clearer voice codes for custom Telesign Voice; Prefer phishing-resistant authenticators at sign-in",
+        "8 fixes"
+      ]
+    },
+    {
+      "id": "r-opa-1202",
+      "prod": "oie",
+      "parent": "rn-opa-plat",
+      "ver": "OPA 2026.48.0",
+      "chan": "Preview",
+      "date": "2026-12-02",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-48-0.htm",
+      "items": [
+        "Application Administrator role for Okta Privileged Access",
+        "Secret search by template field values"
+      ]
+    },
+    {
+      "id": "r-oce-1202",
+      "prod": "oce",
+      "parent": "rn-oce-prev",
+      "ver": "2026.48.0",
+      "chan": "Preview",
+      "date": "2026-12-02",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+      "items": [
+        "More MCP servers in the OIN catalog",
+        "Custom attributes for the Coupa app",
+        "Governance for Workflows now available in GA",
+        "End of Life for Self-Service Registration on Classic Engine",
+        "3 fixes"
+      ]
+    },
+    {
+      "id": "r-wf-1202",
+      "prod": "wf",
+      "parent": "rn-wf-prev",
+      "ver": "2026.48.0",
+      "chan": "Preview",
+      "date": "2026-12-02",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-48-0.htm",
+      "items": [
+        "Governance for Workflows now available in GA",
+        "Markdown Descriptions",
+        "2 fixes"
+      ]
+    },
+    {
+      "id": "r-oie-1202",
+      "prod": "oie",
+      "parent": "rn-oie-prev",
+      "ver": "2026.48.0",
+      "chan": "Preview",
+      "date": "2026-12-02",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-48-0.htm",
+      "items": [
+        "Preview deployment of 2026.48.0; Okta doesn't keep separate Preview notes once superseded, so this links to the 2026.48.0 notes"
+      ]
+    },
+    {
+      "id": "r-iga-1202",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.48.0",
+      "chan": "GA",
+      "date": "2026-12-02",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-48-0.htm",
+      "items": [
+        "Governance for Workflows",
+        "Enhanced campaign progress bar",
+        "Unified requester experience: GA in Production",
+        "1 fix"
+      ]
+    },
     {
       "id": "r-oie-1130",
       "prod": "oie",
       "parent": "rn-oie-prod",
       "ver": "2026.47.1",
       "chan": "Production",
-      "date": "2026-11-30",
-      "upcoming": true,
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/okta-relnotes.htm",
+      "date": "2026-12-01",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-47-1.htm",
       "items": [
-        "Scheduled. Dates are subject to change."
+        "SPIFFE JWT-SVID for AI agents",
+        "Sign-In Widget 7.52.0",
+        "LDAP agent 5.26.3, On-Prem MFA agent 1.8.10",
+        "New System Log events for Agent Gateway",
+        "EA: Smart Card certificate policy AMR mapping",
+        "EA: On-demand identity verification",
+        "7 fixes"
+      ]
+    },
+    {
+      "id": "r-wf-1201",
+      "prod": "wf",
+      "parent": "rn-wf-prod",
+      "ver": "2026.47.1",
+      "chan": "Production",
+      "date": "2026-12-01",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-47-1.htm",
+      "items": [
+        "4 fixes"
+      ]
+    },
+    {
+      "id": "r-oce-1201",
+      "prod": "oce",
+      "parent": "rn-oce-prod",
+      "ver": "2026.47.1",
+      "chan": "Production",
+      "date": "2026-12-01",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-47-1.htm",
+      "items": [
+        "LDAP agent 5.26.3, On-Prem MFA agent 1.8.10",
+        "New System Log events for Agent Gateway",
+        "3 fixes"
+      ]
+    },
+    {
+      "id": "r-ispm-1125",
+      "prod": "ispm",
+      "parent": "rn-ispm",
+      "ver": "25 Nov announcement",
+      "chan": "GA",
+      "date": "2026-11-25",
+      "url": "https://help.okta.com/ispm/en-us/content/topics/releasenotes/ispm/versions/release-ispm-2026-11-25.htm",
+      "items": [
+        "Claude Enterprise and Claude Platform integration: GA"
+      ]
+    },
+    {
+      "id": "r-oag-1120",
+      "prod": "oag",
+      "parent": "rn-oag",
+      "ver": "2026.45.3",
+      "chan": "GA",
+      "date": "2026-11-20",
+      "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-45-3.htm",
+      "items": [
+        "Security enhancements"
       ]
     },
     {
@@ -20,11 +439,94 @@
       "parent": "rn-oie-prev",
       "ver": "2026.47.1",
       "chan": "Preview",
-      "date": "2026-11-18",
-      "upcoming": true,
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/okta-relnotes.htm",
+      "date": "2026-11-19",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-47-1.htm",
       "items": [
-        "Scheduled. Dates are subject to change."
+        "SPIFFE JWT-SVID client authentication",
+        "SPIFFE JWT-SVID for AI agents",
+        "Sign-In Widget 7.52.0",
+        "LDAP agent 5.26.3, On-Prem MFA agent 1.8.10",
+        "New System Log events for Agent Gateway",
+        "EA: Device Visibility for Windows (Desktop MFA and Device-Bound SSO)",
+        "EA: On-demand identity verification",
+        "7 fixes"
+      ]
+    },
+    {
+      "id": "r-oce-1119",
+      "prod": "oce",
+      "parent": "rn-oce-prev",
+      "ver": "2026.47.1",
+      "chan": "Preview",
+      "date": "2026-11-19",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-47-1.htm",
+      "items": [
+        "LDAP agent 5.26.3, On-Prem MFA agent 1.8.10",
+        "3 fixes"
+      ]
+    },
+    {
+      "id": "r-wf-1119",
+      "prod": "wf",
+      "parent": "rn-wf-prev",
+      "ver": "2026.47.1",
+      "chan": "Preview",
+      "date": "2026-11-19",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-47-1.htm",
+      "items": [
+        "4 fixes"
+      ]
+    },
+    {
+      "id": "r-oag-1119",
+      "prod": "oag",
+      "parent": "rn-oag",
+      "ver": "2026.45.2",
+      "chan": "GA",
+      "date": "2026-11-19",
+      "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-45-2.htm",
+      "items": [
+        "Security enhancements"
+      ]
+    },
+    {
+      "id": "r-iga-1118",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.47.1",
+      "chan": "GA + EA",
+      "date": "2026-11-18",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-47-1.htm",
+      "items": [
+        "Import all unmanaged accounts option (Office 365, Active Directory, OPP and JDBC apps)",
+        "EA: Certify unmanaged accounts for AD and Entra ID groups",
+        "EA: Certify intra-app group based separation of duties violations",
+        "1 fix"
+      ]
+    },
+    {
+      "id": "r-opa-1118",
+      "prod": "oie",
+      "parent": "rn-opa-plat",
+      "ver": "OPA 2026.47.1",
+      "chan": "Production",
+      "date": "2026-11-18",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-47-1.htm",
+      "items": [
+        "Configurable server inactivity and retention",
+        "Service user name length limit (new service users: 20 characters or fewer)"
+      ]
+    },
+    {
+      "id": "r-oag-1118",
+      "prod": "oag",
+      "parent": "rn-oag",
+      "ver": "2026.45.1",
+      "chan": "GA",
+      "date": "2026-11-18",
+      "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-45-1.htm",
+      "items": [
+        "Security enhancements"
       ]
     },
     {
@@ -34,7 +536,7 @@
       "ver": "2026.46.0",
       "chan": "Production",
       "date": "2026-11-17",
-      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/production.htm",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-46-0.htm",
       "items": [
         "Client token no longer appears in Invoke and Resume URLs (send it in the x-api-client-token header)",
         "Harmony SASE connector renamed to Check Point SASE",
@@ -85,7 +587,7 @@
       "ver": "2026.46.0",
       "chan": "GA",
       "date": "2026-11-12",
-      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/aerial-releasenotes.htm",
+      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/versions/release-aerial-2026-46-0.htm",
       "items": [
         "RSS feeds for Aerial release notes",
         "1 fix (SKU updates failed when the org blocked traffic from Japan)"
@@ -132,7 +634,7 @@
       "ver": "OPA 2026.46.0",
       "chan": "Preview",
       "date": "2026-11-12",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/opa-release-notes-platform.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-46-0.htm",
       "items": [
         "Active Directory account management (no Support request needed to enable)",
         "Okta Privileged Access in the first-party App Switcher"
@@ -145,7 +647,7 @@
       "ver": "2026.46.0",
       "chan": "Preview",
       "date": "2026-11-12",
-      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/preview.htm",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-46-0.htm",
       "items": [
         "Client token no longer appears in Invoke and Resume URLs (send it in the x-api-client-token header)",
         "Harmony SASE connector renamed to Check Point SASE",
@@ -159,7 +661,7 @@
       "ver": "IGA 2026.46.0",
       "chan": "Production + Preview",
       "date": "2026-11-11",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-46-0.htm",
       "items": [
         "Certify resource collections in resource and user campaigns: GA in Production",
         "Resource collections support groups, push groups and non-EM apps",
@@ -176,7 +678,7 @@
       "ver": "2026.45.1",
       "chan": "EA",
       "date": "2026-11-11",
-      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/mcpserver-releasenotes.htm",
+      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-45-1.htm",
       "items": [
         "User lifecycle actions: activate, reactivate, suspend, unsuspend, unlock, reset factors",
         "Group rules: list, get, create, replace, delete, activate, deactivate"
@@ -191,7 +693,7 @@
       "date": "2026-11-10",
       "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-45-1.htm",
       "items": [
-        "None security option removed for new API Endpoint flows (existing flows unchanged)",
+        "None security option removed for new API Endpoint flows in Compliance and Federal/Military cells (existing flows unchanged)",
         "4 fixes"
       ]
     },
@@ -223,6 +725,32 @@
         "Radius Agent 2.29",
         "Okta Provisioning Agent 3.3.3",
         "3 fixes"
+      ]
+    },
+    {
+      "id": "r-iga-1104",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.45.1",
+      "chan": "GA",
+      "date": "2026-11-04",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-45-1.htm",
+      "items": [
+        "2 fixes"
+      ]
+    },
+    {
+      "id": "r-mcp-1104",
+      "prod": "mcp",
+      "parent": "rn-mcp",
+      "ver": "2026.44.0",
+      "chan": "EA",
+      "date": "2026-11-04",
+      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-44-0.htm",
+      "items": [
+        "Access reviews: work through access certification and security access reviews",
+        "Custom profile attributes in user and group tools",
+        "Shorter, action-based tool names; Identity Governance tool split into seven (clients that call tools by name must update)"
       ]
     },
     {
@@ -355,7 +883,7 @@
       "ver": "IGA 2026.44.0",
       "chan": "Preview",
       "date": "2026-10-28",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-44-0.htm",
       "items": [
         "Certify resource collections in resource and identity campaigns: GA in Preview",
         "Unified requester experience (dashboard, Slack, Teams): GA in Preview",
@@ -402,6 +930,18 @@
       "url": "https://help.okta.com/oag/en-us/content/topics/releasenotes/oag/versions/release-oag-2026-44-0.htm",
       "items": [
         "Security enhancements"
+      ]
+    },
+    {
+      "id": "r-mcp-1021",
+      "prod": "mcp",
+      "parent": "rn-mcp",
+      "ver": "2026.42.1",
+      "chan": "EA",
+      "date": "2026-10-21",
+      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-42-1.htm",
+      "items": [
+        "User credential management: passwords, recovery questions, forgot-password flow"
       ]
     },
     {
@@ -452,7 +992,7 @@
       "ver": "OPA 2026.44.0",
       "chan": "Preview",
       "date": "2026-10-19",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/opa-release-notes-platform.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-44-0.htm",
       "items": [
         "Okta Privileged Access automated app provisioning (no manual OIN app or SCIM setup)",
         "Credential version history for databases"
@@ -465,7 +1005,7 @@
       "ver": "OPA 2026.42.1",
       "chan": "Production",
       "date": "2026-10-15",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/opa-release-notes-platform.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-42-1.htm",
       "items": [
         "Service account names for SaaS and Universal Directory accounts can be up to 100 characters (was 50)"
       ]
@@ -506,7 +1046,7 @@
       "ver": "IGA 2026.42.1",
       "chan": "Preview",
       "date": "2026-10-14",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-42-1.htm",
       "items": [
         "Certify unmanaged accounts",
         "Governance Analyzer recommendation update",
@@ -563,22 +1103,6 @@
       ]
     },
     {
-      "id": "r-iga-1012",
-      "prod": "oie",
-      "parent": "rn-oie-iga",
-      "ver": "IGA 2026.41.0",
-      "chan": "Production + Preview",
-      "date": "2026-10-12",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
-      "items": [
-        "Account Reconciliation and Entitlement Reconciliation, with results reports",
-        "Configure access to the resource catalog: GA in Production",
-        "Group self-ownership: GA in Production",
-        "Resource collections: GA in Preview",
-        "Convert users from custom to policy without access changes: GA in Preview"
-      ]
-    },
-    {
       "id": "r-oce-1012",
       "prod": "oce",
       "parent": "rn-oce-prod",
@@ -594,6 +1118,22 @@
         "Support for SharePoint Server Subscription Edition",
         "PowerShell scripts for Active Directory",
         "EA: OIN Community Integrations"
+      ]
+    },
+    {
+      "id": "r-iga-1012",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.41.0",
+      "chan": "Production + Preview",
+      "date": "2026-10-07",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-41-0.htm",
+      "items": [
+        "Account Reconciliation and Entitlement Reconciliation, with results reports",
+        "Configure access to the resource catalog: GA in Production",
+        "Group self-ownership: GA in Production",
+        "Resource collections: GA in Preview",
+        "Convert users from custom to policy without access changes: GA in Preview"
       ]
     },
     {
@@ -615,7 +1155,7 @@
       "ver": "2026.41.0",
       "chan": "GA",
       "date": "2026-10-07",
-      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/aerial-releasenotes.htm",
+      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/versions/release-aerial-2026-41-0.htm",
       "items": [
         "Protected Actions email notifications show the cross-org admin's full name and username"
       ]
@@ -627,7 +1167,7 @@
       "ver": "2026.09.2",
       "chan": "Production",
       "date": "2026-10-05",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/archive/oie-relnotes-2026.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-09-2.htm",
       "items": [
         "Unique MCP server names",
         "Editable resource URL for MCP servers",
@@ -658,7 +1198,7 @@
       "ver": "2026.09.1",
       "chan": "Production",
       "date": "2026-09-28",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/archive/oie-relnotes-2026.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-09-1.htm",
       "items": [
         "CIMD for AI agents",
         "UI update for MCP server scopes",
@@ -673,7 +1213,7 @@
       "ver": "OPA 2026.09.3",
       "chan": "Production",
       "date": "2026-09-28",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/opa-release-notes-platform.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/privileged-access/versions/release-opa-platform-2026-09-3.htm",
       "items": [
         "Database privileged access management (GA): discover database accounts, rotate and vault credentials, MFA or approval before access"
       ]
@@ -685,7 +1225,7 @@
       "ver": "2026.09.1",
       "chan": "Preview",
       "date": "2026-09-17",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/archive/oie-relnotes-2026.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-09-1.htm",
       "items": [
         "MCP server custom scopes in separate dialog",
         "Access Requests: auto-reassign manager tasks on manager change",
@@ -696,27 +1236,13 @@
       ]
     },
     {
-      "id": "r-iga-0917",
-      "prod": "oie",
-      "parent": "rn-oie-iga",
-      "ver": "IGA 2026.09.1",
-      "chan": "Preview",
-      "date": "2026-09-17",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
-      "items": [
-        "Stage certification campaigns before launch",
-        "Requester timeline view",
-        "Manager-change reassignment of tasks and questions"
-      ]
-    },
-    {
       "id": "r-wf-0916",
       "prod": "wf",
       "parent": "rn-wf-prev",
       "ver": "2026.09.1",
       "chan": "Preview",
       "date": "2026-09-16",
-      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/preview.htm",
+      "url": "https://help.okta.com/wf/en-us/content/topics/releasenotes/workflows/versions/release-wf-2026-09-1.htm",
       "items": [
         "OPA connector: streaming for List Resource Groups",
         "Fix: List Resource Groups capped at 100",
@@ -730,7 +1256,7 @@
       "ver": "2026.09.0",
       "chan": "Production",
       "date": "2026-09-15",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/archive/oie-relnotes-2026.htm",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/versions/release-prod-2026-09-0.htm",
       "items": [
         "Cross App Access (XAA) for AI agents and apps, all customers",
         "Manual MCP server registration, DCR and OIN MCP catalog",
@@ -742,34 +1268,33 @@
       ]
     },
     {
-      "id": "r-iga-090",
-      "prod": "oie",
-      "parent": "rn-oie-iga",
-      "ver": "IGA 2026.09.0",
-      "chan": "Production",
-      "date": "2026-09-15",
-      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/iga-release-notes.htm",
-      "items": [
-        "Certification of AI agent resource connections",
-        "MCP server scopes in campaign reviews",
-        "Access Request limits raised (25 users per task, 1,000 bundles/groups)"
-      ]
-    },
-    {
       "id": "r-oce-090",
       "prod": "oce",
       "parent": "rn-oce-arch",
       "ver": "2026.09.0",
       "chan": "Production",
       "date": "2026-09-15",
-      "approx": true,
-      "url": "https://help.okta.com/en-us/content/topics/releasenotes/archive/oce-relnotes-2026.htm",
+      "url": "https://help.okta.com/en-us/content/topics/releasenotes/versions/release-prod-2026-09-0.htm",
       "items": [
         "REMOTE_DESKTOP and MALWARE_PROXIES zone categories",
         "Okta Integration Wizard",
         "JA4 TLS fingerprinting",
         "AD/LDAP agent disruption email notifications",
         "EA: entitlement import safeguards, generic DB connector HA and incremental imports"
+      ]
+    },
+    {
+      "id": "r-iga-0917",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.09.1",
+      "chan": "Preview",
+      "date": "2026-09-09",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-09-1.htm",
+      "items": [
+        "Stage certification campaigns before launch",
+        "Requester timeline view",
+        "Manager-change reassignment of tasks and questions"
       ]
     },
     {
@@ -783,6 +1308,20 @@
       "items": [
         "access_by_lua_file directive now requires a feature flag (security fix, OKTA-1278334)",
         "Upgrade no longer applies pre-existing cloud user data (OKTA-1258051)"
+      ]
+    },
+    {
+      "id": "r-iga-090",
+      "prod": "oie",
+      "parent": "rn-oie-iga",
+      "ver": "IGA 2026.09.0",
+      "chan": "Production",
+      "date": "2026-09-02",
+      "url": "https://help.okta.com/oie/en-us/content/topics/releasenotes/iga/versions/release-iga-2026-09-0.htm",
+      "items": [
+        "Certification of AI agent resource connections",
+        "MCP server scopes in campaign reviews",
+        "Access Request limits raised (25 users per task, 1,000 bundles/groups)"
       ]
     },
     {
@@ -827,13 +1366,25 @@
       ]
     },
     {
+      "id": "r-aer-083",
+      "prod": "aerial",
+      "parent": "rn-aer",
+      "ver": "2026.08.3",
+      "chan": "GA",
+      "date": "2026-08-26",
+      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/versions/release-aerial-2026-08-3.htm",
+      "items": [
+        "Users given the Aerial Member role through a group can request access to managed orgs"
+      ]
+    },
+    {
       "id": "r-mcp-ea",
       "prod": "mcp",
       "parent": "rn-mcp",
       "ver": "Early Access",
       "chan": "EA",
       "date": "2026-08-19",
-      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/mcpserver-releasenotes.htm",
+      "url": "https://help.okta.com/mcp/en-us/content/topics/releasenotes/mcpserver/versions/release-mcp-2026-08-2.htm",
       "items": [
         "Okta Managed MCP Server available in Early Access (Core Identity and Identity Governance SKUs)"
       ]
@@ -863,19 +1414,6 @@
       "items": [
         "Advanced inventory filters (Limited EA)",
         "DORA, NIS2, CAF and TISAX on the Controls page"
-      ]
-    },
-    {
-      "id": "r-aer-083",
-      "prod": "aerial",
-      "parent": "rn-aer",
-      "ver": "2026.08.3",
-      "chan": "GA",
-      "date": "2026-08-01",
-      "approx": true,
-      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/aerial-releasenotes.htm",
-      "items": [
-        "Users given the Aerial Member role through a group can request access to managed orgs"
       ]
     },
     {
@@ -909,9 +1447,8 @@
       "parent": "rn-aer",
       "ver": "2026.03.3",
       "chan": "GA",
-      "date": "2026-03-01",
-      "approx": true,
-      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/aerial-releasenotes.htm",
+      "date": "2026-03-25",
+      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/versions/release-aerial-2026-03-3.htm",
       "items": [
         "Fixes for access request conditions and adding managed orgs"
       ]
@@ -922,9 +1459,8 @@
       "parent": "rn-aer",
       "ver": "2026.03.0",
       "chan": "EA",
-      "date": "2026-03-01",
-      "approx": true,
-      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/aerial-releasenotes.htm",
+      "date": "2026-03-04",
+      "url": "https://help.okta.com/aerial/en-us/content/topics/releasenotes/aerial/versions/release-aerial-2026-03-0.htm",
       "items": [
         "Org groups and Aerial member role (EA)"
       ]
