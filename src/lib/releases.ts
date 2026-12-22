@@ -65,6 +65,16 @@ export function weekOf(ver: string): number | null {
   return n > 12 && n <= 53 ? n : null;
 }
 
+/**
+ * Okta ends most API change titles with a release stage ("… is GA in Preview", "… is self-service EA in Preview").
+ * Splits that off so it can be shown as a tag; titles without a stage are returned unchanged.
+ */
+export function splitStatus(title: string): { text: string; status: string | null } {
+  const m = title.match(/^(.+?)\s+(?:is|are)(?:\s+now)?\s+(self-service\s+)?(GA|EA|Beta)(?:\s+in\s+(Preview|Production))?$/i);
+  if (!m) return { text: title, status: null };
+  return { text: m[1], status: m[3] + (m[4] ? ` ${m[4]}` : "") };
+}
+
 /** Short date for summaries, e.g. "12 Oct 2026" or "Oct 2026" when only the month is known. */
 export function shortDate(r: Release): string {
   if (!r.date) return "undated";
