@@ -129,7 +129,7 @@ const AtlasGraph = forwardRef<AtlasGraphHandle, AtlasGraphProps>(function AtlasG
     NODES.forEach((n) => {
       if (!visible(n) || !hot(n) || !n.rel?.date) return;
       // IGA and OPA releases sit under Identity Engine but get their own label
-      const key = n.prod + ":" + (/^(IGA|OPA) /.test(n.rel.ver) ? n.rel.ver.slice(0, 3) : "");
+      const key = (n.rel.line ?? n.prod) + ":" + (/^(IGA|OPA) /.test(n.rel.ver) ? n.rel.ver.slice(0, 3) : "");
       const cur = newestHot.get(key);
       if (!cur || n.rel.date > (cur.rel!.date || "")) newestHot.set(key, n);
     });
@@ -155,7 +155,7 @@ const AtlasGraph = forwardRef<AtlasGraphHandle, AtlasGraphProps>(function AtlasG
       d.className = "lbl " + (n._near ? "l3" : n.level === 0 ? "l0" : n.level === 1 ? "l1" : "") + (h ? " rel" : "") +
         (!n._near && (matches(n) || (n.id === sel && !h && n.level > 1)) ? " hit" : "");
       const wk = n.rel ? weekOf(n.rel.ver) : null;
-      d.textContent = n.kind === "release" && n.rel ? `${PRODUCTS[n.prod].name} ${n.rel.ver}${wk ? ` · wk ${wk}` : ""}` : n.label;
+      d.textContent = n.kind === "release" && n.rel ? `${n.rel.line ?? PRODUCTS[n.prod].name} ${n.rel.ver}${wk ? ` · wk ${wk}` : ""}` : n.label;
       d.style.color = (n.level === 1 || n.pin) && n.prod !== "res" ? PRODUCTS[n.prod].color : "";
     });
   };
@@ -341,7 +341,8 @@ const AtlasGraph = forwardRef<AtlasGraphHandle, AtlasGraphProps>(function AtlasG
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         if (!reducedMotion()) NODES.forEach((n) => { const o = (n as any).__threeObj; if (o?.userData?.fx) animateNode(o, now / 1000, dt); });
       }
-      const cam = G.camera().position; const box = labelsEl.current!;
+      const cam = G.camera().position; const box = labelsEl.current;
+      if (!box) return; // one frame can still run while the map unmounts
       const tg = G.controls().target || { x: 0, y: 0, z: 0 };
       // Only reposition ~250 labels when the view actually changed: saves CPU/battery when idle
       const sig = [cam.x, cam.y, cam.z, tg.x, tg.y, tg.z].map((v: number) => v.toFixed(2)).join(",");
@@ -475,7 +476,7 @@ const AtlasGraph = forwardRef<AtlasGraphHandle, AtlasGraphProps>(function AtlasG
         {pop && (
           <>
             <button className="x" onClick={() => setPopId(null)} aria-label="Close">×</button>
-            <div className="t">{pop.kind === "release" && pop.rel ? `${PRODUCTS[pop.prod].name} ${pop.rel.ver} · ${pop.rel.chan}` : pop.label}</div>
+            <div className="t">{pop.kind === "release" && pop.rel ? `${pop.rel.line ?? PRODUCTS[pop.prod].name} ${pop.rel.ver} · ${pop.rel.chan}` : pop.label}</div>
             <div className="p">{pathOf(pop)}</div>
             <div className="u">{pop.url.replace(/^https?:\/\//, "")}</div>
             <div>
@@ -499,7 +500,7 @@ function Legend({ atlas, hidden, onToggle }: { atlas: Atlas; hidden: Set<Product
           <i style={{ background: atlas.products[k].color }} />{atlas.products[k].name}
         </button>
       ))}
-      {atlas.id === "help" && <span className="chip static"><i style={{ background: "var(--new)" }} />New release <i style={{ background: "var(--up)", marginLeft: 6 }} />Upcoming</span>}
+      <span className="chip static"><i style={{ background: "var(--new)" }} />New release{atlas.id === "help" && <> <i style={{ background: "var(--up)", marginLeft: 6 }} />Upcoming</>}</span>
     </div>
   );
 }
