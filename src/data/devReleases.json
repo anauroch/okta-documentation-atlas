@@ -1,0 +1,611 @@
+{
+  "snapshotDate": "2026-12-22",
+  "releases": [
+    {
+      "id": "dr-oie-1216",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.51.0",
+      "chan": "API",
+      "date": "2026-12-16",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-51-0",
+      "items": [
+        "Provisioning Tasks API is now GA in Preview",
+        "Application Grants API support for Client ID Metadata Document (CIMD) apps",
+        "Resource indicators and multiple audiences for custom authorization servers is GA in Production",
+        "On-demand identity verification is GA in Preview",
+        "Attack protection policy is GA in Preview",
+        "Rate limit notifications available for standard admin roles",
+        "Device Integrations API now returns the Device Posture Provider claim lifetime is GA in Preview",
+        "Device Assurance Policies API now supports grace period notification frequency is GA in Preview",
+        "Docs: new guides for securing Tines and Microsoft Copilot Studio AI agents",
+        "1 bug fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1216",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.51.0",
+      "chan": "API",
+      "date": "2026-12-16",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-51-0",
+      "items": [
+        "Provisioning Tasks API is now GA in Preview",
+        "Rate limit notifications available for standard admin roles"
+      ]
+    },
+    {
+      "id": "dr-opa-1216",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.51.0",
+      "chan": "API",
+      "date": "2026-12-16",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-51-0",
+      "items": [
+        "Updates to the pam.security_policy.evaluate System Log event"
+      ]
+    },
+    {
+      "id": "dr-oag-1214",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-access-gateway",
+      "line": "Access Gateway",
+      "ver": "2026.51.0",
+      "chan": "API",
+      "date": "2026-12-14",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-access-gateway/#version-2026-51-0",
+      "items": [
+        "Access Gateway offline mode is GA",
+        "2 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-opa-1210",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.50.1",
+      "chan": "API",
+      "date": "2026-12-10",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-50-1",
+      "items": [
+        "Assignments support for servers and server accounts is EA in Preview",
+        "Sync Now for SaaS app accounts is GA in Preview",
+        "Searchable secrets by template field values"
+      ]
+    },
+    {
+      "id": "dr-oie-1209",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.50.1",
+      "chan": "API",
+      "date": "2026-12-09",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-50-1",
+      "items": [
+        "Device Integration APIs are GA in Production",
+        "Cross App Access for Agent Gateway is GA in Preview",
+        "Okta for AI Agents v1 APIs migration to v2",
+        "New IP service categories for enhanced dynamic zones",
+        "All-of device assurance conditions for app sign-in policy rules are self-service EA in Preview",
+        "Block API traffic to the Classic Engine Authentication API is self-service EA in Preview",
+        "9 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1209",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.50.1",
+      "chan": "API",
+      "date": "2026-12-09",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-50-1",
+      "items": [
+        "New IP service categories for enhanced dynamic zones",
+        "Self-service registration enhancements",
+        "4 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-iga-1209",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.50.1",
+      "chan": "API",
+      "date": "2026-12-09",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-50-1",
+      "items": [
+        "AI Insights for access request approvals is self-service EA",
+        "Stage certification campaigns before launch is GA in Production",
+        "Submit individual entitlement requests is self-service EA"
+      ]
+    },
+    {
+      "id": "dr-oie-1202",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.48.0",
+      "chan": "API",
+      "date": "2026-12-02",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-48-0",
+      "items": [
+        "New endpoints for device OS accounts is GA in Preview",
+        "AI agent lifecycle events have new event types",
+        "New event types for Secure Access Monitor plugin registration and deletion",
+        "Self-service registration policy for ITP is GA in Production",
+        "Device Visibility for Windows: Desktop MFA and Device-Bound SSO is GA in Preview",
+        "Delegation links API now supports MCP server metadata",
+        "Updates to the user.risk.detect System Log event",
+        "Runtime Kill Switch for Agent Gateway AI agents is GA in Preview",
+        "On-prem Connector for SAP NetWeaver ABAP is GA in Production",
+        "Choose which IdP federated users re-authenticate with is EA",
+        "Docs: new guides for securing ServiceNow AI Agent Studio and Databricks Genie AI agents; API Integration Actions reference updated",
+        "6 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1202",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.48.0",
+      "chan": "API",
+      "date": "2026-12-02",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-48-0",
+      "items": [
+        "On-prem Connector for SAP NetWeaver ABAP is GA in Production",
+        "4 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-iga-1202",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.48.0",
+      "chan": "API",
+      "date": "2026-12-02",
+      "approx": true,
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-48-0",
+      "items": [
+        "Automate access request management with Tasks APIs is GA in Production",
+        "Cancel request APIs are GA in Production",
+        "Unified requester experience is GA in Production"
+      ]
+    },
+    {
+      "id": "dr-opa-1119",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.47.1",
+      "chan": "API",
+      "date": "2026-11-19",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-47-1",
+      "items": [
+        "Secrets by path APIs are GA"
+      ]
+    },
+    {
+      "id": "dr-oie-1118",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.47.1",
+      "chan": "API",
+      "date": "2026-11-18",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-47-1",
+      "items": [
+        "New Agent Gateway System Log events",
+        "On-demand identity verification is self-service EA in Preview",
+        "SPIFFE JWT-SVID client authentication is GA",
+        "Smart Card certificate policy AMR mapping is EA in Preview",
+        "Device Visibility for Windows: Desktop MFA and Device-Bound SSO is EA",
+        "2 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-iga-1118",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.47.1",
+      "chan": "API",
+      "date": "2026-11-18",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-47-1",
+      "items": [
+        "Certify unmanaged accounts for AD and Entra ID groups is EA",
+        "Certify intra-app group based separation of duties violations is self-service EA"
+      ]
+    },
+    {
+      "id": "dr-oie-1111",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.46.0",
+      "chan": "API",
+      "date": "2026-11-11",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-46-0",
+      "items": [
+        "Source property for AI agents",
+        "Passkey (FIDO2 WebAuthn) support for user identification policies is GA in Production",
+        "Multiple platform mappings and external ID filter for AI agents",
+        "AI agent attributes in custom claims is GA in Preview",
+        "Attack protection policy is EA",
+        "Start API Integration Actions integrations from the Home page is GA in Production",
+        "Support cases for ISV integration and submission help",
+        "2 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1111",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.46.0",
+      "chan": "API",
+      "date": "2026-11-11",
+      "approx": true,
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-46-0",
+      "items": [
+        "Support cases for ISV integration and submission help"
+      ]
+    },
+    {
+      "id": "dr-iga-1111",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.46.0",
+      "chan": "API",
+      "date": "2026-11-11",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-46-0",
+      "items": [
+        "Resource collections with Okta groups, Okta push groups, and non-Entitlement Management apps is GA in Production",
+        "Increased Access Request task assignee limit",
+        "Certify resource collections - User campaigns is GA in Production",
+        "Certify resource collections - Resource campaigns is GA in Production"
+      ]
+    },
+    {
+      "id": "dr-opa-1111",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.46.0",
+      "chan": "API",
+      "date": "2026-11-11",
+      "approx": true,
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-46-0",
+      "items": [
+        "OPA Active Directory API resources are GA"
+      ]
+    },
+    {
+      "id": "dr-oie-1104",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.45.1",
+      "chan": "API",
+      "date": "2026-11-04",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-45-1",
+      "items": [
+        "Import staged AI agents",
+        "Multiple AGENT_IMPORT client authentication settings per app instance",
+        "4 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1104",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.45.1",
+      "chan": "API",
+      "date": "2026-11-04",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-45-1",
+      "items": [
+        "1 bug fixed"
+      ]
+    },
+    {
+      "id": "dr-opa-1103",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.45.1",
+      "chan": "API",
+      "date": "2026-11-03",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-45-1",
+      "items": [
+        "Resource group and project in SaaS app account API responses"
+      ]
+    },
+    {
+      "id": "dr-oie-1028",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.44.0",
+      "chan": "API",
+      "date": "2026-10-28",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-44-0",
+      "items": [
+        "Self-service registration policy for ITP is GA in Preview",
+        "Anything-as-a-Source device import is GA in Production",
+        "High Risk Proxy detection is GA in Preview",
+        "Connect MCP servers to downstream resources as OAuth clients is GA in Preview",
+        "Actor claim support for OAuth 2.0 On-Behalf-Of Token Exchange is GA in Production",
+        "Connect with Okta removal",
+        "System Log event for indicators of compromise detection is GA in Preview",
+        "OAuth 2.0 client credentials grant is GA",
+        "Okta Expression Language support for XAA resource identifiers",
+        "Monitor integration performance",
+        "New System Log event for updates to the managed server's attributes in Okta Privileged Access",
+        "System Log event for updated IoC protection status is GA in Preview",
+        "Cross App Access support for MCP Servers is GA in Preview",
+        "Cross App Access with an external identity provider is GA in Preview",
+        "Match on AAGUID alone for passkey authenticator groups is self-service EA in Preview",
+        "Single audience claim for custom authorization servers",
+        "Incomplete authorization check for SAML delegation links to MCP servers",
+        "Docs: new journeys for building XAA resource and requesting apps; guide for validating ID-JAG tokens",
+        "4 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1028",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.44.0",
+      "chan": "API",
+      "date": "2026-10-28",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-44-0",
+      "items": [
+        "Anything-as-a-Source device import is GA in Production",
+        "High Risk Proxy detection is GA in Preview",
+        "Actor claim support for OAuth 2.0 On-Behalf-Of Token Exchange is GA in Production",
+        "System Log event for indicators of compromise detection is GA in Preview",
+        "New System Log event for updates to the managed server's attributes in Okta Privileged Access",
+        "System Log event for updated IoC protection status is GA in Preview",
+        "OAuth 2.0 client credentials grant is GA",
+        "Monitor integration performance",
+        "3 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-iga-1028",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.44.0",
+      "chan": "API",
+      "date": "2026-10-28",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-44-0",
+      "items": [
+        "Unified requester experience is GA in Preview",
+        "Certify resource collections - Resource campaigns is GA in Preview",
+        "Certify resource collections - User campaigns is GA in Preview",
+        "Stage certification campaigns before launch is GA in Preview",
+        "Access Request email notification settings"
+      ]
+    },
+    {
+      "id": "dr-opa-1019",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.44.0",
+      "chan": "API",
+      "date": "2026-10-19",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-44-0",
+      "items": [
+        "Credential versioning for Okta Privileged Access database accounts is GA"
+      ]
+    },
+    {
+      "id": "dr-oie-1014",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.42.1",
+      "chan": "API",
+      "date": "2026-10-14",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-42-1",
+      "items": [
+        "Mutual TLS client authentication for OAuth 2.0 is self-service EA in Preview",
+        "Device Visibility for macOS: Device Bound SSO sessions is EA",
+        "1 bug fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1014",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.42.1",
+      "chan": "API",
+      "date": "2026-10-14",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-42-1",
+      "items": [
+        "Mutual TLS client authentication for OAuth 2.0 is self-service EA in Preview"
+      ]
+    },
+    {
+      "id": "dr-iga-1013",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.42.1",
+      "chan": "API",
+      "date": "2026-10-13",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-42-1",
+      "items": [
+        "Certify unmanaged accounts is EA"
+      ]
+    },
+    {
+      "id": "dr-oie-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#version-2026-41-0",
+      "items": [
+        "NFC authenticator available with Adaptive MFA",
+        "Okta Expression Language now supports a session IdP property",
+        "Actor claim support for OAuth 2.0 On-Behalf-Of Token Exchange is GA in Preview",
+        "Prompt users to enroll a passkey is GA in Production",
+        "Password provisioning is now configurable during user creation",
+        "User identification policy is GA in Production",
+        "WebAuthn authenticator enrollments include transports values is GA in Production",
+        "PowerShell scripts for Active Directory is GA in Production",
+        "New System Log events for staging Access Certification campaigns is EA",
+        "Self-service registration policy for ITP is self-service EA in Preview",
+        "Email channel for Direct Authentication is self-service EA in Preview",
+        "Authenticator Groups API is self-service EA in Preview",
+        "Single Certificate Issuer is GA in Preview",
+        "App branding migration",
+        "Docs: version notation changes from year.month to year.week; new guides for Salesforce Agentforce and Google Vertex AI agents",
+        "2 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-oce-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026",
+      "line": "Classic Engine",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026/#version-2026-41-0",
+      "items": [
+        "Actor claim support for OAuth 2.0 On-Behalf-Of Token Exchange is GA in Preview",
+        "Password provisioning is now configurable during user creation",
+        "PowerShell scripts for Active Directory is GA in Production",
+        "New System Log events for staging Access Certification campaigns is EA",
+        "App branding migration",
+        "Developer documentation updates"
+      ]
+    },
+    {
+      "id": "dr-iga-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-governance",
+      "line": "Identity Governance",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-governance/#version-2026-41-0",
+      "items": [
+        "Configure access to the resource catalog is GA in Production",
+        "New System Log events for staging Access Certification campaigns is EA",
+        "Resource collections with Okta groups, Okta push groups, and non-Entitlement Management apps is GA in Preview",
+        "Developer documentation update",
+        "2 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-opa-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#version-2026-41-0",
+      "items": [
+        "New exclude_rules query parameter for the Security Policies API is GA",
+        "Developer documentation update"
+      ]
+    },
+    {
+      "id": "dr-aer-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-aerial",
+      "line": "Aerial",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-aerial/#version-2026-41-0",
+      "items": [
+        "Developer documentation update"
+      ]
+    },
+    {
+      "id": "dr-mcp-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-mcp-server",
+      "line": "Open Source MCP Server",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-mcp-server/#version-2026-41-0",
+      "items": [
+        "Developer documentation update"
+      ]
+    },
+    {
+      "id": "dr-sdk-1007",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-dev-tools",
+      "line": "Developer Tools",
+      "ver": "2026.41.0",
+      "chan": "API",
+      "date": "2026-10-07",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-dev-tools/#version-2026-41-0",
+      "items": [
+        "Developer documentation update: version notation changes from year.month to year.week"
+      ]
+    },
+    {
+      "id": "dr-oie-0930",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-identity-engine",
+      "line": "Identity Engine",
+      "ver": "2026.09.2",
+      "chan": "API",
+      "date": "2026-09-30",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-identity-engine/#weekly-release-2026-09-2",
+      "items": [
+        "Agent SSO support for third-party OIDC apps is GA in Preview",
+        "Unique MCP server names",
+        "Automatic phishing resistance for FastPass in authentication chains",
+        "Secure multiple MCP servers with Okta custom authorization servers is GA in Preview",
+        "Extensible AI Agent Profile Schema and Custom Attributes is Beta",
+        "Editable resource URL for MCP servers",
+        "Cross App Access support for AI agents and apps for all customers is GA in Production",
+        "Certificate Authorities API is EA",
+        "Passkey (FIDO2 WebAuthn) authenticator enabled by default",
+        "3 bugs fixed"
+      ]
+    },
+    {
+      "id": "dr-opa-0928",
+      "prod": "drn",
+      "parent": "d-release-notes-2026-okta-privileged-access",
+      "line": "Privileged Access",
+      "ver": "2026.09.2",
+      "chan": "API",
+      "date": "2026-09-28",
+      "url": "https://developer.okta.com/docs/release-notes/2026-okta-privileged-access/#weekly-release-2026-09-2",
+      "items": [
+        "Database privileged access management is GA",
+        "New properties for Assignments API is EA"
+      ]
+    }
+  ]
+}
