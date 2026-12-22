@@ -90,6 +90,8 @@ src/
 
 Release data is a snapshot in `src/data/releases.json`, not a live feed. The browser can't read help.okta.com directly because of CORS.
 
+The developer.okta.com changelog works the same way: `src/data/devReleases.json` with its own `devReleases.lock`. The rules below apply to both files.
+
 The data is **hash-locked**. `npm run build` first runs `scripts/check-data.mjs`, which:
 
 - validates every entry: known product, an existing release-notes parent page, ISO dates, `https://help.okta.com` or `developer.okta.com` URLs, non-empty items, and no "shipped" date after the snapshot date;
