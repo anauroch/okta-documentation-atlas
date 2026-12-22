@@ -11,6 +11,8 @@ export interface Product {
 export interface Release {
   id: string;
   prod: ProductKey;
+  /** product line shown instead of the prod name (developer changelog) */
+  line?: string;
   /** id of the release-notes page node this entry hangs off */
   parent: string;
   ver: string;
