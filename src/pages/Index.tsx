@@ -1,10 +1,12 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { AtlasGraphHandle, Mode } from "@/components/AtlasGraph";
 import ReleaseRadar from "@/components/ReleaseRadar";
+import DevChangelog from "@/components/DevChangelog";
 import DetailCard from "@/components/DetailCard";
 import ListView from "@/components/ListView";
 import { ATLASES, nodeById, otherSystem, systemOf } from "@/data/systems";
 import { RELEASES } from "@/data/releases";
+import { DEV_RELEASES } from "@/data/devReleases";
 import type { ProductKey, SystemId } from "@/data/types";
 import { rollLastVisit, store, WINDOW_CHOICES } from "@/lib/releases";
 
@@ -16,7 +18,7 @@ type View = "map" | "list";
 const snapLabel = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 const reducedMotion = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
-const RELEASE_IDS = new Set(RELEASES.map((r) => r.id));
+const RELEASE_IDS = new Set([...RELEASES, ...DEV_RELEASES].map((r) => r.id));
 
 // Read once per page load: the previous visit date, then today's date is stored for next time.
 const LAST_VISIT = rollLastVisit();
@@ -199,15 +201,8 @@ export default function Index() {
             <ReleaseRadar winDays={winDays} setWinDays={setWinDays} read={read} setRead={setRead} hidden={hidden} lastVisit={LAST_VISIT}
               onShow={(id) => (view === "map" ? showOnMap(id) : select(id))} />
           ) : (
-            <div className="card">
-              <span className="eyebrow">Developer release notes</span>
-              <p className="text-[13px] text-ink-2 my-1.5">API and SDK release notes live on developer.okta.com, one page per product and year.</p>
-              <ul className="kids">
-                {atlas.childrenOf("d-relnotes").filter((c) => c.level === 2 && !/archive/i.test(c.label)).map((c) => (
-                  <li key={c.id}><button onClick={() => (view === "map" ? showOnMap(c.id) : select(c.id))}>› {c.label}</button></li>
-                ))}
-              </ul>
-            </div>
+            <DevChangelog winDays={winDays} setWinDays={setWinDays} read={read} setRead={setRead}
+              onShow={(id) => (view === "map" ? showOnMap(id) : select(id))} />
           )}
           <DetailCard atlas={atlas} id={atlas.byId[selectedId] ? selectedId : atlas.root} winDays={winDays}
             onSelect={(id) => (view === "map" ? showOnMap(id) : select(id))} />
