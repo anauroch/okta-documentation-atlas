@@ -256,3 +256,10 @@ code{font-family:var(--mono);font-size:.92em}
 .ship-chip{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:10px;white-space:nowrap;
   font-family:var(--mono);font-size:11.5px;color:var(--ink-2);background:var(--label-bg);border:1px solid var(--line);border-radius:8px;padding:4px 6px 4px 10px}
 .ship-chip button{font-family:var(--body);font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--accent);color:#fff}
+
+/* Developer changelog */
+.cl-win button{padding:4px 9px;font-size:12.5px;white-space:nowrap}
+.cl-win .n{font-family:var(--mono);font-size:10.5px;opacity:.7;margin-left:2px;font-variant-numeric:tabular-nums}
+.pill.st{margin-left:6px;white-space:nowrap;vertical-align:1px}
+.list-tools .btn{white-space:nowrap}
+.cl-foot{margin:10px 0 0;font-size:12px;color:var(--ink-3)}
