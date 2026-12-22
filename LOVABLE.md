@@ -16,7 +16,7 @@ How it is organised:
 
 Constraints:
 
-- Never edit `src/data/releases.json` or `src/data/releases.lock`. Release data must come from help.okta.com and be reviewed by a person; the build fails on unreviewed changes. If a request needs new release entries, stop and ask the owner to provide them with source URLs.
+- Never edit `src/data/releases.json`, `src/data/devReleases.json` or their `.lock` files. Release data must come from help.okta.com or developer.okta.com and be reviewed by a person; the build fails on unreviewed changes. If a request needs new release entries, stop and ask the owner to provide them with source URLs.
 - Don't add analytics, tracking, cookies or third-party scripts, fonts or images. They'd break the CSP and the privacy notice.
 - Keep `3d-force-graph` pinned at 1.80.0.
 - The dev server runs on port 8080 and `@/` resolves to `src/`.
