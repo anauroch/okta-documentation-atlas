@@ -17,7 +17,7 @@ export default function DetailCard({ atlas, id, winDays, onSelect }: Props) {
   return (
     <div className="card detail">
       <span className="eyebrow">Selected</span>
-      <h3>{r ? `${PRODUCTS[n.prod].name} ${r.ver}` : n.label}{wk && <span className="wk">week {wk}</span>}</h3>
+      <h3>{r ? `${r.line ?? PRODUCTS[n.prod].name} ${r.ver}` : n.label}{wk && <span className="wk">week {wk}</span>}</h3>
       <div className="path">{pathOf(n)}</div>
       <div className="text-[13px] text-ink-2">
         {r ? (
@@ -32,7 +32,7 @@ export default function DetailCard({ atlas, id, winDays, onSelect }: Props) {
         ) : n.level === 0 ? (
           atlas.id === "help" ? "Click any dot or label in the map. Release dots glow amber when they fall inside the \"new\" window." : "Click any dot or label in the map. Guide topics circle the Guides hub; pages open on developer.okta.com."
         ) : n.kind === "rnhub" || n.kind === "rnpage" ? (
-          atlas.id === "help" ? "Release notes page. Its dated entries hang off it as amber or grey dots." : "Release notes page on developer.okta.com."
+          atlas.id === "help" ? "Release notes page. Its dated entries hang off it as amber or grey dots." : (kids.some((k) => k.rel) ? "Release notes page. Its changelog entries from the last three months hang off it." : "Release notes page on developer.okta.com.")
         ) : kids.length ? `${kids.length} sub-pages mapped below.` : "Leaf page."}
       </div>
       <div className="detail-acts">
